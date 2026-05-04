@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 环境变量（含 API Key）
+.env
+
+# 模型文件（太大）
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+
+# 输出
+outputs/
+*.png
+*.jpg
+
+# 日志
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 打包文件
+*.zip
+*.rar
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pip
+pip-wheel-metadata/
